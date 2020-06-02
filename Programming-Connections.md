@@ -2,12 +2,12 @@
 ## ICD3 Connector 
 |Pin | Function        |
 | :-:| :-------------- |
-| 1  | MCLR/VPP        |
-| 2  | VDD             |
-| 3  | Ground          |
-| 4  | PGD (ICSPDAT)   |
-| 5  | PGC (ICSPCLK)   |
-| 6  | LVP             |
+| 1  | PGM/LVPM        |
+| 2  | PGC (ICSPCLK)   |
+| 3  | PGD (ICSPDAT)   |
+| 4  | Ground          |
+| 5  | VDD             |
+| 6  | CLR/VPP         |
 
 ## XiLogPlusKhrone 
 Connector J7
